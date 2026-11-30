@@ -21,6 +21,9 @@ META={
 'sevillanas-refresh':('Sevillanas refresh','Sevillanas opfrissen','Sevillanas','See workshop details','Bekijk de workshopdetails','sevillanas-refresh'),
 'saaidi-variations':('Saaidi variations','Saaidi-variaties','Raqs Sharqi','Intermediate · some Raqs Sharqi experience','Halfgevorderd · enige ervaring met Raqs Sharqi',None),
 'belly-dance-veil-travelling-movements-techniques':('Belly dance: veil & travelling movements','Buikdans: sluier & verplaatsingen','Raqs Sharqi','Intermediate','Halfgevorderd',None),
+'lindyhopbootcampfeb2027':('Lindy Hop bootcamp','Lindy Hop bootcamp','Lindy Hop','3+ months of Lindy Hop','3+ maanden Lindy Hop','lindy-hop-bootcamp'),
+'bachatasolostylespring2027':('Bachata Solo Style','Bachata Solo Style','Bachata','See workshop details','Bekijk de workshopdetails',None),
+'bachata-choreo':('Bachata Choreo','Bachata Choreo','Bachata','See workshop details','Bekijk de workshopdetails',None),
 'round-trip-to-cuba':('Round Trip to Cuba','Round Trip to Cuba','Cuban salsa','Cuban salsa experience · partner required','Ervaring met Cubaanse salsa · partner verplicht','round-trip-to-cuba')}
 
 def load(item):

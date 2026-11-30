@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "source": "https://portal.shoonyadance.com/api/catalogue",
   "rows": [
     {
@@ -222,7 +222,7 @@
           "date": "2027-01-23",
           "start": "15:00",
           "end": "18:00",
-          "name": "Solo · Module C · Semba: Dips & Tricks",
+          "name": "Solo · Module C · Konpa & Zouk",
           "name_nl": null,
           "price": 55,
           "full": false,
@@ -232,7 +232,7 @@
           "date": "2027-01-23",
           "start": "15:00",
           "end": "18:00",
-          "name": "Couple · Module C · Semba: Dips & Tricks",
+          "name": "Couple · Module C · Konpa & Zouk",
           "name_nl": null,
           "price": 85,
           "full": false,
@@ -356,6 +356,167 @@
       ],
       "details": "https://workshops.shoonyadance.com/round-trip-to-cuba/",
       "book": "https://portal.shoonyadance.com/register/event/round-trip-to-cuba"
+    },
+    {
+      "id": "85138e7d-7325-445e-8cfa-1dd7dd30a76d",
+      "slug": "lindyhopbootcampfeb2027",
+      "kind": "workshop",
+      "date": "2027-02-05",
+      "endDate": "2027-02-05",
+      "start": "18:30",
+      "end": "21:30",
+      "en": "Lindy Hop bootcamp",
+      "nl": "Lindy Hop bootcamp",
+      "style": "Lindy Hop",
+      "level_en": "3+ months of Lindy Hop",
+      "level_nl": "3+ maanden Lindy Hop",
+      "teachers": [
+        "Ann-Sofie Van Enis",
+        "Sep Vermeersch"
+      ],
+      "location": "Studio Art-Deco",
+      "price": 40,
+      "fromPrice": false,
+      "full": false,
+      "sessions": [
+        {
+          "date": "2027-02-05",
+          "start": "18:30",
+          "end": "21:30",
+          "name": "Bootcamp Lindy Hop: Refresh Your Moves in 1 Night",
+          "name_nl": null,
+          "price": 40,
+          "full": false,
+          "partner": false
+        }
+      ],
+      "details": "https://workshops.shoonyadance.com/lindy-hop-bootcamp/",
+      "book": "https://portal.shoonyadance.com/register/workshop/lindyhopbootcampfeb2027"
+    },
+    {
+      "id": "9c34704f-4362-45b8-ac58-3fd39d5904e8",
+      "slug": "bachatasolostylespring2027",
+      "kind": "workshop",
+      "date": "2027-02-18",
+      "endDate": "2027-05-27",
+      "start": "19:00",
+      "end": "20:00",
+      "en": "Bachata Solo Style",
+      "nl": "Bachata Solo Style",
+      "style": "Bachata",
+      "level_en": "See workshop details",
+      "level_nl": "Bekijk de workshopdetails",
+      "teachers": [
+        "Ioanna"
+      ],
+      "location": "Studio Ananta 2",
+      "price": 124,
+      "fromPrice": true,
+      "full": false,
+      "sessions": [
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        },
+        {
+          "date": "2027-02-18",
+          "start": "19:00",
+          "end": "20:00",
+          "name": "Bachata Solo Style",
+          "name_nl": null,
+          "price": 124,
+          "full": false,
+          "partner": false
+        }
+      ],
+      "details": "https://portal.shoonyadance.com/register/workshop/bachatasolostylespring2027",
+      "book": "https://portal.shoonyadance.com/register/workshop/bachatasolostylespring2027"
     },
     {
       "id": "6655defd-9ea9-4abb-b6eb-0fe3aa7af4c6",
@@ -496,6 +657,91 @@
       ],
       "details": "https://portal.shoonyadance.com/register/workshop/belly-dance-veil-travelling-movements-techniques",
       "book": "https://portal.shoonyadance.com/register/workshop/belly-dance-veil-travelling-movements-techniques"
+    },
+    {
+      "id": "40c275db-d902-434d-a13c-5789f18df4f3",
+      "slug": "bachata-choreo",
+      "kind": "workshop",
+      "date": "2027-04-20",
+      "endDate": "2027-05-25",
+      "start": "21:00",
+      "end": "22:00",
+      "en": "Bachata Choreo",
+      "nl": "Bachata Choreo",
+      "style": "Bachata",
+      "level_en": "See workshop details",
+      "level_nl": "Bekijk de workshopdetails",
+      "teachers": [
+        "Alex"
+      ],
+      "location": "Studio Art-Deco 1",
+      "price": 75,
+      "fromPrice": true,
+      "full": false,
+      "sessions": [
+        {
+          "date": "2027-04-20",
+          "start": "21:00",
+          "end": "22:00",
+          "name": "Bachata Choreo",
+          "name_nl": null,
+          "price": 75,
+          "full": false,
+          "partner": true
+        },
+        {
+          "date": "2027-04-20",
+          "start": "21:00",
+          "end": "22:00",
+          "name": "Bachata Choreo",
+          "name_nl": null,
+          "price": 75,
+          "full": false,
+          "partner": true
+        },
+        {
+          "date": "2027-04-20",
+          "start": "21:00",
+          "end": "22:00",
+          "name": "Bachata Choreo",
+          "name_nl": null,
+          "price": 75,
+          "full": false,
+          "partner": true
+        },
+        {
+          "date": "2027-04-20",
+          "start": "21:00",
+          "end": "22:00",
+          "name": "Bachata Choreo",
+          "name_nl": null,
+          "price": 75,
+          "full": false,
+          "partner": true
+        },
+        {
+          "date": "2027-04-20",
+          "start": "21:00",
+          "end": "22:00",
+          "name": "Bachata Choreo",
+          "name_nl": null,
+          "price": 75,
+          "full": false,
+          "partner": true
+        },
+        {
+          "date": "2027-04-20",
+          "start": "21:00",
+          "end": "22:00",
+          "name": "Bachata Choreo",
+          "name_nl": null,
+          "price": 75,
+          "full": false,
+          "partner": true
+        }
+      ],
+      "details": "https://portal.shoonyadance.com/register/workshop/bachata-choreo",
+      "book": "https://portal.shoonyadance.com/register/workshop/bachata-choreo"
     }
   ]
 }
