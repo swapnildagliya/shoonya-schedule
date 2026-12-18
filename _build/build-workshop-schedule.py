@@ -84,6 +84,21 @@ def main():
  target=ROOT/'data/workshop-schedule.json';target.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
  print(f'{len(rows)} dated entries / {len(set(r["slug"] for r in rows))} visible offerings; EN + NL built from public APIs.')
 
+# Dated exceptions where individual booking sessions differ from the parent event.
+SESSION_ROOMS = {
+ ('indian-dance-winter-intensive-2027','2027-01-23'): {'10:00':'Studio Ananta 2','14:00':'Studio Aakash'},
+ ('indian-dance-winter-intensive-2027','2027-01-24'): {'10:00':'Studio Aakash','13:30':'Studio Aakash'},
+ ('kizomba-universe-bootcamp','2027-01-23'): {'15:00':'Studio Ananta'},
+ ('flamenco-technique-3-saturdays','2026-12-19'): {'*':'Studio Ananta 2'},
+ ('flamenco-technique-3-saturdays','2027-01-16'): {'*':'Studio Ananta 2'},
+}
+def venue(row,lang):
+ rooms = SESSION_ROOMS.get((row['slug'],row['date']),{})
+ labels = list(dict.fromkeys(rooms.values())) or [part.replace('Art-Deco','Art Deco') for part in (row.get('location') or '').split(' / ')]
+ if not all(label in ('Studio Art Deco','Studio Art Deco 1','Studio Art Deco 2','Studio Ananta','Studio Ananta 2','Studio Aakash','Shoonya Theatre') for label in labels):
+  return row.get('location') or ''
+ return ' · '.join(['Shoonya Dance Centre',*labels,'Gent' if lang=='nl' else 'Ghent'])
+
 def render_rows(rows,lang):
  out=[];last=None
  for r in rows:
@@ -103,9 +118,11 @@ def render_rows(rows,lang):
    unique=[]
    for s in r['sessions']:
     label=(s.get('name_nl') if lang=='nl' else None) or s['name'];v=f"{s.get('start') or ''}–{s.get('end') or ''} · {label}"
+    assignment=SESSION_ROOMS.get((r['slug'],r['date']),{})
+    if len(set(assignment.values()))>1 and s.get('start') in assignment:v+=' · '+assignment[s['start']]
     if v not in unique:unique.append(v)
    sessions='<details><summary>'+('Sessions & options' if lang=='en' else 'Sessies & opties')+'</summary><ul>'+''.join('<li>'+esc(v)+'</li>' for v in unique)+'</ul></details>'
-  out.append('<article class="workshop-row" data-date="'+r['date']+'" data-end="'+r['endDate']+'" data-style="'+esc(r['style'])+'"><div class="date"><span>'+date+'</span><small>'+wd[ds.weekday()]+'</small></div><div class="event"><p class="style">'+esc({'Indian dance':'Indische dans','Cuban salsa':'Cubaanse salsa','Other':'Andere'}.get(r['style'],r['style']) if lang=='nl' else r['style'])+'</p><h3><a href="'+esc(details)+'">'+esc(title)+'</a></h3><p>'+esc(' · '.join(r['teachers']))+'</p><p class="facts">'+esc(time)+' · '+esc(r['level_'+lang])+'</p><p class="location">'+esc(r['location'])+'</p>'+('<p>'+esc(range_text)+'</p>' if range_text else '')+sessions+'</div><div class="booking"><p class="price">'+esc(price)+'</p><a class="book" href="'+esc(book)+'">'+(('Full — view options' if lang=='en' else 'Volzet — bekijk opties') if r['full'] else ('Book / availability' if lang=='en' else 'Inschrijven / beschikbaarheid'))+' →</a><a class="detail-link" href="'+esc(details)+'">'+('Workshop details' if lang=='en' else 'Workshopdetails')+'</a></div></article>')
+  out.append('<article class="workshop-row" data-date="'+r['date']+'" data-end="'+r['endDate']+'" data-style="'+esc(r['style'])+'"><div class="date"><span>'+date+'</span><small>'+wd[ds.weekday()]+'</small></div><div class="event"><p class="style">'+esc({'Indian dance':'Indische dans','Cuban salsa':'Cubaanse salsa','Other':'Andere'}.get(r['style'],r['style']) if lang=='nl' else r['style'])+'</p><h3><a href="'+esc(details)+'">'+esc(title)+'</a></h3><p>'+esc(' · '.join(r['teachers']))+'</p><p class="facts">'+esc(time)+' · '+esc(r['level_'+lang])+'</p><p class="location">'+esc(venue(r,lang))+'</p>'+('<p>'+esc(range_text)+'</p>' if range_text else '')+sessions+'</div><div class="booking"><p class="price">'+esc(price)+'</p><a class="book" href="'+esc(book)+'">'+(('Full — view options' if lang=='en' else 'Volzet — bekijk opties') if r['full'] else ('Book / availability' if lang=='en' else 'Inschrijven / beschikbaarheid'))+' →</a><a class="detail-link" href="'+esc(details)+'">'+('Workshop details' if lang=='en' else 'Workshopdetails')+'</a></div></article>')
  if last is not None:out.append('</section>')
  return '\n'.join(out)
 def month_label(key,lang):
