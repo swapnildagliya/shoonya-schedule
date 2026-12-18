@@ -195,7 +195,10 @@ a.timeline__node:focus-visible{outline-offset:6px}
 }
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
-  </style>
+    .semester-quick {display:flex;gap:4px 24px;flex-wrap:wrap}
+  .semester-quick a:not([hidden]) {display:inline-flex;align-items:center;min-height:44px}
+  .semester-quick [hidden] {display:none}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -273,7 +276,10 @@ a.timeline__node:focus-visible{outline-offset:6px}
       <div class="poster-copy">
         <h1 class="poster-title" id="hero-title" data-i18n="hero-h1">What dance classes does Shoonya offer <em>this school year?</em></h1>
         <p class="poster-line" data-i18n="hero-sub">Two semesters, an open house, and a free trial week.</p>
-        <a class="textlink" id="hero-cta-link" href="/schedule-sep-2026" data-i18n="hero-cta">See the weekly schedule →</a>
+        <div class="semester-quick">
+          <a class="textlink" id="hero-cta-link" href="/schedule-sep-2026">Sep 2026 → Jan 2027</a>
+          <a class="textlink" id="hero-spring-link" href="/schedule-spring-2027/" data-i18n="spring27-title">Feb → Jun 2027</a>
+        </div>
         <span class="year" data-cfg="schoolYearWide">2026 — 2027</span>
       </div>
     </section>
@@ -768,6 +774,8 @@ a.timeline__node:focus-visible{outline-offset:6px}
       }
       setCard('sep-tag', 'sep-cta', sepRunning, 'sep-cta');
       setCard('spring27-tag', 'spring27-cta', s27Running, 'spring27-cta');
+      document.getElementById('hero-spring-link').hidden = sepOver;
+      document.getElementById('hero-cta-link').textContent = strings[sepOver ? 'spring27-title' : 'sep-title'];
       const currentHref = sepOver ? '/schedule-spring-2027' : '/schedule-sep-2026';
       ['hero-cta-link', 'closing-cta-link'].forEach(function(id) {
         const a = document.getElementById(id); if (a) a.href = currentHref;
